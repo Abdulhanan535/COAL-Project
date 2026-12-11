@@ -18,7 +18,6 @@ Result  : 20
 | Abdulhanan | 2501788 | Module 2 · Infix to postfix |
 | Abdullah Rehan | 2501778 | Module 3 · Postfix evaluator |
 | Haroon | 2501797 | Module 4 · Output, errors and driver |
-| Aitzaz | 2501805 | Testing and documentation |
 
 ## Features
 
