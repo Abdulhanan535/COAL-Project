@@ -1,0 +1,3 @@
+*.asm linguist-language=Assembly
+*.pdf linguist-documentation
+*.pptx linguist-documentation
